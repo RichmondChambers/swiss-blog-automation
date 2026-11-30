@@ -2085,7 +2085,17 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "unused"
+    "status": "delivery_pending",
+    "delivery": {
+      "title": "When Can a Foreign Employer Approve Remote Work From Switzerland?",
+      "previous_status": "unused",
+      "workflow": {
+        "repository": "RichmondChambers/swiss-blog-automation",
+        "run_id": "46501403569",
+        "attempt": "1",
+        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/46501403569"
+      }
+    }
   },
   {
     "topic": "Trainee Route Refused: When Swiss Authorities See Disguised Employment",
