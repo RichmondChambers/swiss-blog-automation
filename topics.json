@@ -2107,17 +2107,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "When Swiss Authorities Refuse a Trainee Placement as an Ordinary Job",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "47069595021",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/47069595021"
-      }
-    }
+    "status": "used",
+    "used_title": "When Swiss Authorities Refuse a Trainee Placement as an Ordinary Job",
+    "used_at_utc": "2026-12-03T08:53:59Z"
   },
   {
     "topic": "Swiss Founder Work Authorisation: What Makes a Business Plan Persuasive?",
