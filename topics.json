@@ -2129,17 +2129,9 @@
       "Explain commercial viability and Swiss economic interest.",
       "Cover funding, customers, premises and job creation carefully."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "What Makes a Business Plan Persuasive for a Swiss Founder Work Permit?",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "47367961113",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/47367961113"
-      }
-    }
+    "status": "used",
+    "used_title": "What Makes a Business Plan Persuasive for a Swiss Founder Work Permit?",
+    "used_at_utc": "2026-12-04T15:49:41Z"
   },
   {
     "topic": "Swiss Schengen Visa Financial Means: Funds, Sponsorship and Declarations",
