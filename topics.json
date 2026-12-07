@@ -2151,17 +2151,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "Whose Funds Count for a Swiss Schengen Visa?",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "47913165036",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/47913165036"
-      }
-    }
+    "status": "used",
+    "used_title": "Whose Funds Count for a Swiss Schengen Visa?",
+    "used_at_utc": "2026-12-07T20:42:06Z"
   },
   {
     "topic": "Swiss Naturalisation After Absence or Interrupted Residence",
