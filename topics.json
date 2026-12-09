@@ -2173,7 +2173,17 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "unused"
+    "status": "delivery_pending",
+    "delivery": {
+      "title": "When Can You Apply for Swiss Naturalisation After Living Abroad?",
+      "previous_status": "unused",
+      "workflow": {
+        "repository": "RichmondChambers/swiss-blog-automation",
+        "run_id": "48417201153",
+        "attempt": "1",
+        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/48417201153"
+      }
+    }
   },
   {
     "topic": "Swiss Entrepreneur Investment Evidence: What Shows Financial Viability?",
