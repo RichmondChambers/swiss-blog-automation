@@ -2195,17 +2195,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "What Funding Evidence Supports a Swiss Founder’s Work Permit Application?",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "48904417827",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/48904417827"
-      }
-    }
+    "status": "used",
+    "used_title": "What Funding Evidence Supports a Swiss Founder’s Work Permit Application?",
+    "used_at_utc": "2026-12-12T00:21:13Z"
   },
   {
     "topic": "Swiss Student Permit Procedure: Consulate, Canton and SEM Sequencing",
