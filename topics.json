@@ -2217,7 +2217,17 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "unused"
+    "status": "delivery_pending",
+    "delivery": {
+      "title": "Studying in Switzerland: Where Do You Apply and When Can You Travel?",
+      "previous_status": "unused",
+      "workflow": {
+        "repository": "RichmondChambers/swiss-blog-automation",
+        "run_id": "49453890761",
+        "attempt": "1",
+        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/49453890761"
+      }
+    }
   },
   {
     "topic": "EU/EFTA Family Members in Switzerland: Who Has Derived Residence Rights?",
