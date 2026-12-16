@@ -2239,17 +2239,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "Which Family Members Can Join an EU/EFTA National in Switzerland?",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "49863989075",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/49863989075"
-      }
-    }
+    "status": "used",
+    "used_title": "Which Family Members Can Join an EU/EFTA National in Switzerland?",
+    "used_at_utc": "2026-12-16T17:57:24Z"
   },
   {
     "topic": "Swiss C Permit Preservation Before an Overseas Assignment or Study Period",
