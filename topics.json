@@ -2261,17 +2261,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "When to Request C Permit Preservation Before Work or Study Abroad",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "50307262821",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/50307262821"
-      }
-    }
+    "status": "used",
+    "used_title": "When to Request C Permit Preservation Before Work or Study Abroad",
+    "used_at_utc": "2026-12-18T13:45:17Z"
   },
   {
     "topic": "Housing and Health Insurance for Swiss Retirement Residence: Practical Conditions That Can Decide the Case",
