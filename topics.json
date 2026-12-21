@@ -2283,27 +2283,9 @@
       "Explain accommodation and insurance evidence.",
       "Flag differences between EU/EFTA and non-EU/EFTA applicants where relevant."
     ],
-    "status": "delivery_pending",
-    "legal_review": {
-      "attempt_count": 3,
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "50849009382",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/50849009382"
-      },
-      "diagnostic_file": "50849009382_1_20261221T164218563530Z_housing-and-health-insurance-for-swiss-retirement-residence-practical-conditions_legal_memo.json"
-    },
-    "delivery": {
-      "title": "Retiring in Switzerland: What Housing and Health Cover Must You Show?",
-      "previous_status": "needs_legal_review",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "50856516300",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/50856516300"
-      }
-    }
+    "status": "used",
+    "used_title": "Retiring in Switzerland: What Housing and Health Cover Must You Show?",
+    "used_at_utc": "2026-12-21T17:24:30Z"
   },
   {
     "topic": "Swiss Family Reunification for Stepchildren: Evidence and Consent Issues",
