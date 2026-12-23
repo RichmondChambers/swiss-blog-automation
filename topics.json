@@ -2305,17 +2305,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "Can My Stepchild Join Me in Switzerland, and Whose Consent Is Needed?",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "51358931922",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/51358931922"
-      }
-    }
+    "status": "used",
+    "used_title": "Can My Stepchild Join Me in Switzerland, and Whose Consent Is Needed?",
+    "used_at_utc": "2026-12-23T14:45:42Z"
   },
   {
     "topic": "Swiss Retirement Residence for Non-EU Retirees: Why Discretion Matters",
