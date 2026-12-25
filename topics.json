@@ -2327,17 +2327,9 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "delivery_pending",
-    "delivery": {
-      "title": "Retiring in Switzerland: Why Eligibility Alone Does Not Secure a Permit",
-      "previous_status": "unused",
-      "workflow": {
-        "repository": "RichmondChambers/swiss-blog-automation",
-        "run_id": "51800486099",
-        "attempt": "1",
-        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/51800486099"
-      }
-    }
+    "status": "used",
+    "used_title": "Retiring in Switzerland: Why Eligibility Alone Does Not Secure a Permit",
+    "used_at_utc": "2026-12-25T14:39:36Z"
   },
   {
     "topic": "Swiss Short-Term Assignment: Business Visit or Project Work?",
