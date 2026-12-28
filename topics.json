@@ -2349,7 +2349,17 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "unused"
+    "status": "delivery_pending",
+    "delivery": {
+      "title": "When Does a Swiss Business Visit Become Project Work?",
+      "previous_status": "unused",
+      "workflow": {
+        "repository": "RichmondChambers/swiss-blog-automation",
+        "run_id": "52348586278",
+        "attempt": "1",
+        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/52348586278"
+      }
+    }
   },
   {
     "topic": "Athletes and Coaches Working in Switzerland: Immigration Issues to Check",
