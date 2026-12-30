@@ -2371,7 +2371,17 @@
       "Keep the analysis tied to the applicant's facts, evidence and procedural posture.",
       "Avoid generic checklist content where a route-specific explanation is needed."
     ],
-    "status": "unused"
+    "status": "delivery_pending",
+    "delivery": {
+      "title": "Competing or Coaching in Switzerland: Can You Start Your First Session?",
+      "previous_status": "unused",
+      "workflow": {
+        "repository": "RichmondChambers/swiss-blog-automation",
+        "run_id": "52774841350",
+        "attempt": "1",
+        "url": "https://github.com/RichmondChambers/swiss-blog-automation/actions/runs/52774841350"
+      }
+    }
   },
   {
     "topic": "Swiss Lump Sum Taxation and Physical Presence: How Much Substance Is Enough?",
